@@ -1,0 +1,45 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: #1e1e1e;
+  color: #00FFB3;
+  text-align: center;
+  padding: 20px;
+}
+
+textarea {
+  width: 80%;
+  height: 250px;
+  background: #252526;
+  color: #00FFB3;
+  border: none;
+  padding: 10px;
+  font-size: 15px;
+  resize: none;
+}
+
+button, select {
+  margin: 10px;
+  padding: 10px 15px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+button {
+  background-color: #4CAF50;
+  color: white;
+  font-size: 16px;
+}
+
+select {
+  background-color: #333;
+  color: white;
+}
+
+form {
+  display: inline;
+}
+
+audio {
+  margin-top: 15px;
+}
